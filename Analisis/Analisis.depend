@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1762620198 source:c:\users\mariano\desktop\facultad\analisis\analisis\main.cpp
+	<iostream>
+	<string>
+	"calculos.h"
+
+1762625182 c:\users\mariano\desktop\facultad\analisis\analisis\calculos.h
+
+1762619313 source:c:\users\mariano\desktop\facultad\analisis\analisis\calculos.cpp
+	"calculos.h"
+	<cmath>
+
